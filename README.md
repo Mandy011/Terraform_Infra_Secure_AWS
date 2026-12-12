@@ -342,11 +342,11 @@ Workflow location:
 
 # 👨‍💻 Author
 
-**Garv Garg**
+**Mandeep Kiran**
 
-GitHub: https://github.com/CloudwithGarv
+GitHub: https://github.com/mandy011
 
-LinkedIn: https://www.linkedin.com/in/cloudwithgarv/
+LinkedIn: https://www.linkedin.com/in/mandeepkiran/
 
 ---
 
